@@ -40,7 +40,8 @@
     }
   },
   "permissions": [
-    "storage"
+    "storage",
+    "tabs"
   ],
   "minimum_chrome_version": "96"
 }
